@@ -18,18 +18,16 @@ int binarySearch(const vector<int>& arr, int target) {
 
     while (low <= high) {
         int mid = low + (high - low)/ 2;
-        std::cout << "mid: " << mid << endl;
+
         if (arr[mid] == target) return mid;
 
         // if mid el is smaller than target, cut left half
         if (arr[mid] < target) {
             low = mid + 1;
-            std::cout << "low: " << low << endl;
         }
         // if mid el is bigger than target, cut right half
         else {
             high = mid - 1;
-            std::cout << "high: " << mid << endl;
         }
     }
     return -1;
